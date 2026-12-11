@@ -38,6 +38,7 @@
 **Detection and tracking**
 
 - [Biohub - Cell Tracking During Development](#biohub---cell-tracking-during-development)
+- [Real-time Tumor Tracking for MRI-Guided Radiotherapy](#real-time-tumor-tracking-for-mri-guided-radiotherapy-trackrad2025)
 
 **Image synthesis, enhancement and reconstruction**
 
@@ -483,6 +484,18 @@ The organizers published the normalized overall scores under *Preliminary Result
 | 202609 | Sergio Alvarez | [1st Place Solution — Tracking-by-Detection with a Per-Cell Visual Tracker](https://www.kaggle.com/competitions/biohub-cell-tracking-during-development/writeups/1st-place-solution) | 0.97759 | [Code](https://www.kaggle.com/code/sersasj/biohub-1st-place-inference) |
 | 202609 | Soheil Ayati | [2nd Place Solution — From Microscopy to Lineage Graphs](https://www.kaggle.com/competitions/biohub-cell-tracking-during-development/writeups/2nd-place-solution) | 0.97041 | [Code](https://www.kaggle.com/code/soheilayati/biohub-2nd-place-notebook) |
 | 202609 | Yusuke Uchida | [3rd Place Solution — Cell Tracking with 2.5D/3D Ensembles and Lineage Graph Optimization](https://www.kaggle.com/competitions/biohub-cell-tracking-during-development/writeups/3rd-place-solution) | 0.96714 | [Code](https://github.com/yu4u/kaggle-biohub-3rd) |
+
+### Real-time Tumor Tracking for MRI-Guided Radiotherapy [(TrackRAD2025)](https://trackrad2025.grand-challenge.org/)
+
+[Final results](https://doi.org/10.1016/j.media.2026.104134) · [Dataset](https://huggingface.co/datasets/LMUK-RADONC-PHYS-RES/TrackRAD2025) · [Challenge code](https://github.com/LMUK-RADONC-PHYS-RES/trackrad2025)
+
+| Date   | First author                   | Paper title | DSC ↑ | MASD (mm) ↓ | HD95 (mm) ↓ | ECD (mm) ↓ | Relative D98 ↑ | Runtime per frame (ms) ↓ | Code |
+| ------ | ------------------------------ | ----------- | ----: | ----------: | ----------: | ---------: | -------------: | -----------------------: | ---- |
+| 202609 | Amparo Soeli Betancourt Tarifa | [Real-time tumor tracking for magnetic resonance-guided radiotherapy using label-efficient foundation model adaptation](https://doi.org/10.1016/j.phro.2026.101078) | 0.891 | 1.5 | 4.2 | 1.7 | 0.936 | 43 | [Code](https://github.com/DIAGNijmegen/TrackRAD25_submission) |
+| 202608 | Kailin He                      | [A Three-Stage Semi-supervised Fine-Tuning Method for SAM2 in Real-Time MRI Tumor Segmentation](https://link.springer.com/chapter/10.1007/978-3-032-35046-6_1) | 0.886 | 1.5 | 4.5 | 1.9 | 0.963 | 61 | [Code](https://github.com/togetherhkl/TrackRAD2025) |
+| 202608 | Felix Knispel                  | [Tumor Tracking as Point Tracking: CoTracker3 in the TrackRAD2025 Challenge](https://link.springer.com/chapter/10.1007/978-3-032-35046-6_2) | 0.876 | 1.7 | 4.5 | 1.9 | 0.925 | 18 | NA |
+| 202608 | Hung Chu                       | [An Adapted SAM2.1 Framework for Real-Time Tumor Segmentation in MRI-Guided Radiotherapy](https://link.springer.com/chapter/10.1007/978-3-032-35046-6_3) | 0.871 | 2.0 | 5.3 | 2.2 | 0.939 | 24 | NA |
+| 202608 | Maximilian Nielsen             | [No Chains, Just Gains: Ensembled SAM2.1 Motion-Tracking for Cine-MRI (TrackRAD 2025)](https://link.springer.com/chapter/10.1007/978-3-032-35046-6_4) | 0.880 | 2.1 | 5.6 | 2.2 | 0.932 | 515 | NA |
 
 ## Image synthesis, enhancement and reconstruction
 
